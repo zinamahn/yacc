@@ -144,7 +144,7 @@
                 android:layout_toStartOf="@id/browseContentItemActions"
                 android:layout_toEndOf="@id/browseContentItemIcon"
                 android:ellipsize="end"
-                android:maxLines="2"
+                android:maxLines="6"
                 android:text="@string/all"
                 android:focusable="false"
                 android:textAppearance="@android:style/TextAppearance.Material.Medium"
