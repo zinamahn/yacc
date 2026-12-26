@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+ *
+ * Copyright (C) 2014 www.yaacc.de
+ *
+ * This program is free software; you can redistribute it and/or
+ * modify it under the terms of the GNU General Public License
+ * as published by the Free Software Foundation; either version 3
+ * of the License, or (at your option) any later version.
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program; if not, write to the Free Software
+ * Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA  02111-1307, USA.
+-->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent">
+
+    <RelativeLayout
+        android:id="@+id/contentListHeaderRow"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageButton
+            android:id="@+id/contentListBackButton"
+            style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+            android:foreground="@drawable/focus_ring"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentStart="true"
+            android:layout_marginBottom="5dp"
+            android:contentDescription="@string/icon"
+            app:srcCompat="@drawable/ic_baseline_arrow_back_32"
+                        app:tint="?attr/colorControlNormal" />
+
+        <LinearLayout
+            android:id="@+id/contentListSortToggle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentEnd="true"
+            android:layout_marginBottom="5dp"
+            android:orientation="horizontal">
+
+
+            <!-- New layout only (ContentListFragment hides it in the classic tabs): shows the list of
+                 servers from any folder depth; the arrow at the left only goes back one step. -->
+            <ImageButton
+                android:id="@+id/contentListServersButton"
+                style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+                android:foreground="@drawable/focus_ring"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:contentDescription="@string/server_list_button"
+                android:visibility="gone"
+                app:srcCompat="@drawable/ic_baseline_sensors_32"
+                app:tint="?attr/colorControlNormal" />
+
+            <ImageButton
+                android:id="@+id/contentListSearchButton"
+                style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+                android:foreground="@drawable/focus_ring"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:contentDescription="@string/search_content"
+                app:srcCompat="@drawable/ic_baseline_search_32"
+                app:tint="?attr/colorControlNormal" />
+
+            <ImageButton
+                android:id="@+id/contentListSortByNameButton"
+                style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+                android:foreground="@drawable/focus_ring"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:contentDescription="@string/sort_by_name"
+                app:srcCompat="@drawable/ic_baseline_sort_by_alpha_32"
+                app:tint="?attr/colorControlNormal" />
+
+            <ImageButton
+                android:id="@+id/contentListSortByDateButton"
+                style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+                android:foreground="@drawable/focus_ring"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:contentDescription="@string/sort_by_date"
+                app:srcCompat="@drawable/ic_baseline_date_range_32"
+                app:tint="?attr/colorControlNormal" />
+
+            <ImageButton
+                android:id="@+id/contentListViewModeToggle"
+                style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+                android:foreground="@drawable/focus_ring"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:contentDescription="@string/toggle_view_mode"
+                app:srcCompat="@drawable/ic_baseline_grid_view_32"
+                app:tint="?attr/colorControlNormal" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/contentListCurrentFolderName"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentStart="true"
+            android:layout_toStartOf="@id/contentListSortToggle"
+            android:focusable="false"
+            android:layout_marginStart="5dp"
+            android:gravity="center_vertical"
+            android:maxLines="1"
+            android:ellipsize="start"
+            android:text="@string/all"
+            android:textAppearance="@android:style/TextAppearance.Material.Medium"
+            android:textColor="?attr/colorOnSurface" />
+    </RelativeLayout>
+
+    <View
+        android:id="@+id/contentListTopSeperator"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_below="@id/contentListHeaderRow"
+        android:background="?attr/colorOutlineVariant" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/contentList"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/contentListBottomBar"
+        android:layout_below="@+id/contentListTopSeperator" />
+
+    <ProgressBar
+        android:id="@+id/contentListProgressBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:visibility="gone"
+        android:indeterminate="true" />
+
+    <!-- Bottom container: separator + the original static footer (current provider, selected
+         receivers). The list above anchors to this container, which is never GONE. When the
+         host owns the receiver bar (new layout, BrowserHost#providesReceiverBar)
+         ContentListFragment sets the three children below GONE and the container collapses to
+         zero height. Anchoring the list to a child that can be GONE is unreliable across Android
+         skins (see the back button note in layout-land). -->
+    <LinearLayout
+        android:id="@+id/contentListBottomBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:orientation="vertical">
+
+        <View
+            android:id="@+id/contentListBottomSeperator"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="?attr/colorOutlineVariant" />
+
+        <TextView
+            android:id="@+id/contentListCurrentProvider"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="5dp"
+            android:drawablePadding="5dp"
+            android:focusable="false"
+            android:gravity="center_vertical"
+            android:minLines="2"
+            android:singleLine="false"
+            android:text="@string/all"
+            android:textAppearance="@android:style/TextAppearance.Material.Medium"
+            android:textColor="?attr/colorOnSurface"
+            app:drawableStartCompat="@drawable/ic_baseline_sensors_32" />
+
+        <TextView
+            android:id="@+id/contentListCurrentReceivers"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="5dp"
+            android:drawablePadding="5dp"
+            android:focusable="false"
+            android:gravity="center_vertical"
+            android:minLines="2"
+            android:singleLine="false"
+            android:text="@string/all"
+            android:textAppearance="@android:style/TextAppearance.Material.Medium"
+            android:textColor="?attr/colorOnSurface"
+            app:drawableStartCompat="@drawable/ic_baseline_devices_32" />
+    </LinearLayout>
+
+</RelativeLayout>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+ *
+ * Copyright (C) 2013 www.yaacc.de 
+ *
+ * This program is free software; you can redistribute it and/or
+ * modify it under the terms of the GNU General Public License
+ * as published by the Free Software Foundation; either version 3
+ * of the License, or (at your option) any later version.
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program; if not, write to the Free Software
+ * Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA  02111-1307, USA.
+-->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent">
+
+    <ListView
+        android:id="@+id/itemList"
+        android:layout_width="wrap_content"
+        android:layout_height="fill_parent"
+        android:layout_above="@+id/controls" />
+
+    <RelativeLayout
+        android:id="@+id/controls"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/controlDevices"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toStartOf="@+id/controlPrev"
+            android:contentDescription="@string/browse_button_devices"
+            app:srcCompat="@drawable/ic_baseline_devices_48"
+                    app:tint="?attr/colorControlNormal" />
+
+        <ImageButton
+            android:id="@+id/controlPrev"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toStartOf="@+id/controlStop"
+            android:contentDescription="@string/browse_button_prev"
+            app:srcCompat="@drawable/ic_baseline_skip_previous_32"
+                    app:tint="?attr/colorControlNormal" />
+
+        <ImageButton
+            android:id="@+id/controlStop"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:contentDescription="@string/browse_button_stop"
+            app:srcCompat="@drawable/ic_baseline_stop_32"
+                    app:tint="?attr/colorControlNormal" />
+
+        <ImageButton
+            android:id="@+id/controlNext"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@+id/controlStop"
+            android:contentDescription="@string/browse_button_next"
+            app:srcCompat="@drawable/ic_baseline_skip_next_32"
+                    app:tint="?attr/colorControlNormal" />
+
+        <ImageButton
+            android:id="@+id/controlReceiverDevices"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_toEndOf="@+id/controlNext"
+            android:contentDescription="@string/browse_button_devices"
+            app:srcCompat="@drawable/ic_baseline_devices_32"
+                    app:tint="?attr/colorControlNormal" />
+
+    </RelativeLayout>
+
+</RelativeLayout>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lint>
+    <issue id="OldTargetApi" severity="ignore" />
+    <issue id="InvalidPackage" severity="ignore" />
+    <issue id="GradleDependency" severity="ignore" />
+    <issue id="SimpleDateFormat" severity="ignore" />
+    <issue id="TrustAllX509TrustManager" severity="ignore" />
+    <issue id="StaticFieldLeak" severity="ignore"/>
+    <issue id="UseSparseArrays" severity="ignore"/>
+    <issue id="UnusedResources" severity="ignore" />
+    <issue id="UselessParent" severity="ignore" />
+    <issue id="IconDipSize" severity="ignore" />
+    <issue id="IconDuplicatesConfig" severity="ignore" />
+    <issue id="IconLocation" severity="ignore" />
+    <issue id="IconDensities" severity="ignore" />
+    <issue id="AlwaysShowAction" severity="ignore" />
+    <issue id="ClickableViewAccessibility" severity="ignore" />
+    <issue id="SetTextI18n" severity="ignore" />
+    <!-- The adaptive launcher icon stays in mipmap-anydpi-v26: with the folder merged into mipmap-anydpi a launcher showed the legacy icon -->
+    <issue id="ObsoleteSdkInt">
+        <ignore path="src/main/res/mipmap-anydpi-v26" />
+        <ignore path="**/mipmap-anydpi-v26" />
+    </issue>
+</lint>

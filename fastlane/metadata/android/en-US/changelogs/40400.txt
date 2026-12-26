@@ -1,0 +1,7 @@
+Version 4.4.0
+- added keyboard support
+- improved stability of media server
+- added shutdown timer 
+- allow configuration of folders shared by the server
+
+

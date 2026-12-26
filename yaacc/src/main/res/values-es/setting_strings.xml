@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+ *
+ * Copyright (C) 2025 www.yaacc.de
+ *
+ * This program is free software; you can redistribute it and/or
+ * modify it under the terms of the GNU General Public License
+ * as published by the Free Software Foundation; either version 3
+ * of the License, or (at your option) any later version.
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program; if not, write to the Free Software
+ * Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA  02111-1307, USA.
+ -->
+<resources>
+    <string name="settings_category_send_rec">enviando y recibiendo</string>
+    <string name="settings_category_browsing">comportamiento de navegación multimedia</string>
+    <string name="settings_selected_provider_title">proveedor de medios actual</string>
+    <string name="settings_change_provider">pestaña para cambiar el proveedor actual</string>
+    <string name="settings_selected_receivers_title">receptores de medios actuales</string>
+    <string name="settings_change_receiver">pestaña para cambiar el receptor actual</string>
+    <string name="settings_audio_app">reproducción de audio</string>
+    <string name="settings_video_app">reproducción de vídeo</string>
+    <string name="settings_image_app">reproducción de imágenes</string>
+    <string name="settings_default_duration">duración predeterminada del elemento</string>
+    <string name="settings_silence_duration">duración del silencio</string>
+    <string name="settings_image_app_on">La reproducción de imágenes locales directamente en YAACC está habilitada.</string>
+    <string name="settings_image_app_off">La reproducción de imágenes locales abre una aplicación de terceros.</string>
+    <string name="settings_video_app_on">La reproducción de video local directamente en YAACC está habilitada.</string>
+    <string name="settings_video_app_off">La reproducción de video local abre una aplicación de terceros.</string>
+    <string name="settings_browse_chunk_size">tamaño del fragmento al navegar</string>
+    <string name="settings_browse_chunk_size_summ">cantidad de elementos obtenidos del servidor en una solicitud</string>
+    <string name="settings_category_appearance">Apariencia</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_dark">Oscuro</string>
+    <string name="settings_theme_light">Claro</string>
+    <string name="settings_log_level">Nivel de registro</string>
+    <string name="settings_browse_audio_on">mostrar archivos de audio</string>
+    <string name="settings_browse_audio_off">no mostrar archivos de audio</string>
+    <string name="settings_browse_video_on">mostrar archivos de vídeo</string>
+    <string name="settings_browse_video_off">no mostrar archivos de video</string>
+    <string name="settings_browse_image_on">mostrar archivos de imagen</string>
+    <string name="settings_browse_image_off">no mostrar archivos de imagen</string>
+    <string name="settings_browse_thumbnails_title">miniaturas</string>
+    <string name="settings_browse_max_results_summ">Cantidad total de elementos obtenidos del servidor</string>
+    <string name="settings_browse_max_results_title">tamaño del conjunto de resultados</string>
+    <string name="settings_browse_thumbnails_on">mostrar miniaturas de imágenes</string>
+    <string name="settings_browse_thumbnails_off">no mostrar miniaturas de imágenes</string>
+    <string name="settings_browse_thumbnails_coverlookup_title">Imágenes de portada</string>
+    <string name="settings_browse_thumbnails_coverlookup_on">Las imágenes de los directorios se utilizan como portadas de música.</string>
+    <string name="settings_browse_thumbnails_coverlookup_off">Las imágenes de los directorios no se utilizan como portadas.</string>
+    <string name="settings_browse_load_threads">número de hilos</string>
+    <string name="settings_browse_load_threads_summ">Configure la cantidad de subprocesos utilizados para cargar contenido desde el servidor UPnP. Más subprocesos provocan una carga más rápida pero aumentan la posibilidad de errores. Los cambios entran en vigor después del reinicio de yaacc.</string>
+    <string name="settings_no_content_found">no se encontró contenido para navegar</string>
+    <string name="settings_local_server_title">configuración del servidor local</string>
+    <string name="settings_upnp_server_title">Servidor UPnP y redes</string>
+    <string name="settings_local_server_activation_title">estado del servidor local</string>
+    <string name="settings_local_server_started">se inicia el servidor local</string>
+    <string name="settings_local_server_stopped">el servidor local está detenido</string>
+    <string name="settings_local_server_receiver_title">servicio de receptor de medios</string>
+    <string name="settings_local_server_receiver_off">el receptor de medios está deshabilitado</string>
+    <string name="settings_local_server_receiver_on">El receptor de medios está habilitado.</string>
+    <string name="settings_local_server_provider_title">servicio de proveedor de medios</string>
+    <string name="settings_local_server_provider_off">el directorio de contenido está deshabilitado</string>
+    <string name="settings_local_server_provider_on">el directorio de contenido está habilitado</string>
+    <string name="settings_local_server_proxy_title">servicio de proxy de medios</string>
+    <string name="settings_local_server_proxy_off">proxy de medios desactivado</string>
+    <string name="settings_local_server_proxy_on">proxy de medios activado</string>
+    <string name="settings_proxy_restrict_receivers_title">Restringir el proxy de medios a los receptores elegidos</string>
+    <string name="settings_proxy_restrict_receivers_on">Solo los receptores elegidos pueden obtener un archivo o enlace compartido</string>
+    <string name="settings_proxy_restrict_receivers_off">Cualquier dispositivo que conozca la dirección puede obtener un archivo o enlace compartido mientras se comparte</string>
+    <string name="settings_local_server_media_filter_title">filtrado de tienda de medios</string>
+    <string name="settings_local_server_media_filter_off">filtrado de la tienda de medios desactivado</string>
+    <string name="settings_local_server_media_filter_on">filtrado de la tienda de medios activado</string>
+    <string name="settings_local_server_testcontent">servidor local usando contenido de prueba</string>
+    <string name="settings_local_server_provider_source_title">fuente del proveedor de medios</string>
+    <string name="settings_local_server_mediastore">servidor local usando mediastore</string>
+    <string name="settings_local_server_serve_images_title">servir imágenes</string>
+    <string name="settings_local_server_serve_images_off">servir imágenes está deshabilitado</string>
+    <string name="settings_local_server_serve_images_on">servir imágenes está habilitado</string>
+    <string name="settings_local_server_serve_music_title">servir música</string>
+    <string name="settings_local_server_serve_music_off">servir música está deshabilitado</string>
+    <string name="settings_local_server_serve_music_on">servir música está habilitado</string>
+    <string name="settings_local_server_serve_video_title">servir vídeos</string>
+    <string name="settings_local_server_serve_video_off">servir video está deshabilitado</string>
+    <string name="settings_local_server_serve_video_on">servir video está habilitado</string>
+    <string name="settings_local_server_name">nombre de red para el servidor local</string>
+    <string name="settings_autostart_title">inicio automático al arrancar</string>
+    <string name="settings_autostart_deactivated">No se inicia nada después del arranque; la aplicación se cierra sola cuando está inactiva.</string>
+    <string name="settings_autostart_activated">Los servicios activados se inician después del arranque; la aplicación no se cierra automáticamente.</string>
+    <string name="settings_sending_upnp_alive_interval">enviando notificaciones activas UPnP</string>
+    <string name="settings_category_playing">comportamiento de reproducción multimedia</string>
+    <string name="settings_replay_title">Repetir en los reproductores nuevos</string>
+    <string name="settings_replay_playlist_on">Los reproductores nuevos repiten la lista. Cada reproductor tiene su propio botón de repetición.</string>
+    <string name="settings_replay_playlist_off">Los reproductores nuevos reproducen la lista una vez. Cada reproductor tiene su propio botón de repetición.</string>
+    <string name="settings_music_player_shuffle_title">Aleatorio en los reproductores nuevos</string>
+    <string name="settings_music_player_shuffle_on">Los reproductores nuevos reproducen en orden aleatorio. Cada reproductor tiene su propio botón aleatorio.</string>
+    <string name="settings_music_player_shuffle_off">Los reproductores nuevos reproducen en orden. Cada reproductor tiene su propio botón aleatorio.</string>
+    <string name="settings_category_synchronization">configuración de sincronización</string>
+    <string name="settings_browse_swipe_off">Cambiar pestañas al tocar</string>
+    <string name="settings_browse_swipe_on">Cambiar pestañas al deslizar y tocar</string>
+    <string name="settings_browse_swipe_title">Desliza el dedo para navegar</string>
+    <string name="settings_local_server_if_filter_names">Interfaces en lista negra para recuperación de direcciones IP.</string>
+    <string name="settings_local_server_serve_saf_title">servir contenido SAF</string>
+    <string name="settings_local_server_serve_saf_off">El contenido de SAF está deshabilitado</string>
+    <string name="settings_local_server_serve_saf_on">El contenido de SAF está habilitado</string>
+    <string name="settings_category_renderer_settings">Configuración del renderizador</string>
+    <string name="settings_local_server_serve_system_audio_title">flujo de audio del sistema</string>
+    <string name="settings_local_server_serve_system_audio_off">La transmisión de audio del sistema está activada</string>
+    <string name="settings_local_server_serve_system_audio_on">La transmisión de audio del sistema está habilitada</string>
+    <string name="settings_local_server_serve_screen_cast_title">transmisión de pantalla</string>
+    <string name="settings_local_server_serve_screen_cast_off">La transmisión de pantalla está deshabilitada</string>
+    <string name="settings_local_server_serve_screen_cast_on">La transmisión de pantalla está habilitada</string>
+    <string name="settings_if_filter_names">Interfaces incluidas en la lista negra para la detección de interfaces de red</string>
+    <string name="settings_selected_interface_title">Interfaz de red</string>
+    <string name="settings_selected_interface_summary">Seleccione una interfaz de red específica (vacío = autodetección)</string>
+    <string name="settings_selected_interface_none">Detección automática (mejor esfuerzo)</string>
+    <string name="settings_selected_interface_blacklisted_warning">⚠️ La interfaz seleccionada está en la lista negra; ¡para utilizarla, elimínela de la lista!</string>
+    <string name="settings_snapcast_category">Snapcast</string>
+    <string name="settings_snapcast_enabled_title">Compatibilidad con Snapcast</string>
+    <string name="settings_snapcast_enabled_summary">Busca servidores Snapcast en tu red, reproduce música en sus grupos y los controla. Activada de forma predeterminada. Mientras está abierta una página que muestra Snapcast, YAACC envía consultas mDNS por la red y se contacta con todos los servidores que se anuncian allí; los anuncios no están autenticados, así que desmarca la casilla en redes en las que no confíes. La música enviada a un servidor va sin cifrar.</string>
+    <string name="settings_snapcast_enabled" translatable="false">settings_snapcast_enabled</string>
+    <string name="settings_snapcast_services_title">Servicios de Snapcast</string>
+    <string name="settings_snapcast_services_summary">Permite que este teléfono funcione como servidor y/o cliente Snapcast, según lo ajustado abajo. La app permanece entonces abierta en segundo plano. Es también el interruptor de la primera página. Necesita la compatibilidad con Snapcast.</string>
+    <string name="settings_snapcast_services" translatable="false">settings_snapcast_services</string>
+    <string name="settings_snapcast_servers_title">Servidores Snapcast</string>
+    <string name="settings_snapcast_servers_summary">Añadir servidores por dirección o quitarlos</string>
+    <string name="settings_snapcast_about_title">Qué necesita Snapcast</string>
+    <string name="settings_snapcast_about_summary">YAACC reproduce en un servidor Snapcast existente; necesita uno accesible en su red. Snapcast es el nombre de un proyecto de código abierto de sus autores; YAACC no está afiliado a él.</string>
+    <string name="settings_snapcast_client_title">Cliente Snapcast</string>
+    <string name="settings_snapcast_client_summary">Permite que este teléfono actúe como cliente Snapcast: su tarjeta aparece entre los receptores y el botón de encendido de la tarjeta lo conecta y desconecta. Se vuelve a conectar con la app (y tras un reinicio si el inicio al arrancar está activado). Desactivado de forma predeterminada. El audio y el control se envían sin cifrar. Necesita los servicios de Snapcast.</string>
+    <string name="settings_snapcast_client_open_title">Detalles del cliente Snapcast</string>
+    <string name="settings_snapcast_client_open_summary">Muestra el estado de la conexión, los valores de sincronización y el registro de eventos de este cliente, para solucionar problemas.</string>
+    <string name="settings_renderer_output_title">Salida</string>
+    <string name="settings_renderer_output_summary">Grupo Snapcast: el receptor solo alimenta al grupo (solo audio), este teléfono calla. El audio se envía sin cifrar al servidor. Cualquier dispositivo que pueda llegar al receptor puede cambiar el volumen y el silencio de todo el grupo.</string>
+    <string name="settings_renderer_output_summary_device">Este dispositivo reproduce audio, imágenes y vídeos.</string>
+    <string name="settings_renderer_output_device">Este dispositivo</string>
+    <string name="settings_renderer_output_group_option">Grupo Snapcast (solo audio)</string>
+    <string name="settings_renderer_output_group_title">Grupo Snapcast</string>
+    <string name="settings_renderer_output_group_none">Ningún grupo elegido. Toque para elegir un servidor y un grupo.</string>
+    <string name="settings_renderer_output_group_server">Grupo en el servidor %1$s. Toque para cambiar.</string>
+    <string name="settings_renderer_output_group_named">%1$s en el servidor %2$s. Toque para cambiar.</string>
+    <string name="settings_renderer_output_group_damaged">El grupo guardado está dañado; el receptor reproduce en este dispositivo. Toque para elegir el grupo de nuevo.</string>
+    <string name="settings_fcast_category">FCast</string>
+    <string name="settings_fcast_about_title">Acerca de FCast</string>
+    <string name="settings_fcast_about_summary">YAACC puede reproducir en receptores FCast de su red. Esta aplicación es una implementación comunitaria independiente del protocolo FCast. No está afiliada a FUTO. FCast es una marca registrada de FUTO.</string>
+    <string name="settings_fcast_enabled_title">Compatibilidad con FCast</string>
+    <string name="settings_fcast_enabled_summary">Busca receptores FCast en tu red y reproduce en ellos. Activada de forma predeterminada. Desmarca la casilla para desactivar FCast por completo: sin búsqueda y sin receptores FCast en las listas (los receptores que añadiste siguen guardados). Mientras está abierta una página que muestra receptores, YAACC envía consultas mDNS y enumera cada dispositivo que se anuncia. Los anuncios no están autenticados: cualquiera en la red puede anunciar un receptor. No se reproduce nada en un receptor antes de que lo selecciones. Los datos se envían sin cifrar con la versión 3 del protocolo y cifrados con la versión 4 (véase abajo).</string>
+    <string name="settings_fcast_receivers_title">Receptores FCast</string>
+    <string name="settings_fcast_receivers_summary">Añadir un receptor por dirección, nombre de dispositivo o enlace de conexión, o quitarlo</string>
+    <string name="settings_fcast_v4_title">Usar la versión 4 cifrada</string>
+    <string name="settings_fcast_v4_summary">Desde Android 10, con un receptor cuya clave se conoce (por su enlace de conexión o su anuncio) se usa la versión 4 cifrada de FCast. Una clave que no coincide se rechaza y nunca se responde con la versión sin cifrar. Desactívelo para usar siempre la versión 3 sin cifrar, por ejemplo si un receptor no funciona con la versión 4. Con un receptor añadido solo por su dirección siempre se usa la versión 3.</string>
+    <string name="settings_sendspin_category">Sendspin</string>
+    <string name="settings_sendspin_about_title">Acerca de Sendspin</string>
+    <string name="settings_sendspin_about_summary">YAACC puede reproducir música en reproductores Sendspin de tu red (los reproductores se encuentran en la red o se añaden por dirección). Un reproductor que solo acepta servidores emparejados se empareja con el token de emparejamiento que muestra el reproductor. Esta aplicación implementa el protocolo Sendspin y no está afiliada a la Open Home Foundation. Sendspin es una marca de la Open Home Foundation.</string>
+    <string name="settings_sendspin_enabled_title">Compatibilidad con Sendspin</string>
+    <string name="settings_sendspin_enabled_summary">Busca reproductores y servidores Sendspin en tu red, reproduce música en ellos y contrólalos. Sendspin es un estándar abierto de audio multiroom que usa, por ejemplo, Music Assistant. Activada de forma predeterminada. Mientras está abierta una página que muestra Sendspin, YAACC envía consultas mDNS por la red y enumera cada reproductor y servidor que se anuncia; los anuncios no están autenticados, así que desmarca la casilla en redes en las que no confíes. No se reproduce nada en un reproductor antes de que lo elijas.</string>
+    <string name="settings_sendspin_players_title">Reproductores Sendspin</string>
+    <string name="settings_sendspin_players_summary">Añadir un reproductor por dirección o quitarlo</string>
+    <string name="sendspin_players_hint">Dirección, por ejemplo 192.168.0.7 o cocina.local:8928</string>
+    <string name="sendspin_players_add">Añadir</string>
+    <string name="sendspin_players_remove">Quitar %1$s</string>
+    <string name="sendspin_players_none">Aún no se ha añadido ningún reproductor</string>
+    <string name="sendspin_players_bad_address">Eso no es una dirección. Usa un nombre de host o una dirección IP, con un puerto opcional.</string>
+    <string name="sendspin_players_too_many">Se pueden añadir como máximo 16 reproductores.</string>
+    <string name="sendspin_players_already">Este reproductor ya está en la lista.</string>
+    <string name="settings_sendspin_unpaired_servers_title">Permitir servidores no emparejados</string>
+    <string name="settings_sendspin_unpaired_servers_summary">Los servidores no emparejados con este teléfono pueden reproducir música en él, y este teléfono puede controlar esos servidores. Entonces cualquiera en tu red podría reproducir en este teléfono. Desactivado: solo servidores emparejados.</string>
+    <string name="settings_sendspin_servers_title">Servidores Sendspin</string>
+    <string name="settings_sendspin_servers_summary">Añadir un servidor por dirección o quitarlo</string>
+    <string name="settings_sendspin_legacy_title">Permitir dispositivos sin cifrado</string>
+    <string name="settings_sendspin_legacy_summary">Acepta también reproductores antiguos que no cifran su conexión. Otros en tu red podrían leer lo que se envía. Desactivado por defecto.</string>
+    <string name="settings_sendspin_advertise_title">Servidor Sendspin</string>
+    <string name="settings_sendspin_advertise_summary">Convierte este teléfono en un servidor Sendspin al que otros se conectan: los reproductores que buscan un servidor (como Kodi) y los controladores (como otro teléfono YAACC) pueden conectarse y controlar lo que reproduce este teléfono. Sin él, este teléfono sigue reproduciendo en los reproductores que encuentra o que añades, y solo este teléfono lo controla. Requiere los servicios de Sendspin.</string>
+    <string name="settings_sendspin_player_title">Reproductor Sendspin</string>
+    <string name="settings_sendspin_player_summary">Otros dispositivos (un servidor como Music Assistant u otro teléfono YAACC) pueden reproducir música en este teléfono. Requiere los servicios de Sendspin.</string>
+    <string name="settings_sendspin_player_pcm_title">Compatibilidad con PCM</string>
+    <string name="settings_sendspin_player_pcm_summary">Audio sin comprimir, el más fiable. Los servidores reciben PCM, FLAC y Opus en este orden; desactiva los demás para elegir uno. Si todos están desactivados, se usa PCM.</string>
+    <string name="settings_sendspin_player_flac_title">Compatibilidad con FLAC</string>
+    <string name="settings_sendspin_player_flac_summary">Compresión sin pérdida: aproximadamente la mitad del tráfico de red de PCM. Desactívalo si el sonido se entrecorta o se detiene.</string>
+    <string name="settings_sendspin_player_opus_title">Compatibilidad con Opus</string>
+    <string name="settings_sendspin_player_opus_summary">Compresión con pérdida y el menor tráfico de red, se ofrece al final. Aún no probado con un servidor real. Desactívalo si el sonido se entrecorta o se detiene.</string>
+    <string name="settings_sendspin_player_show_now_playing_title">Pantalla de metadatos</string>
+    <string name="settings_sendspin_player_show_now_playing_summary">Muestra título, artista, álbum y progreso en la pantalla de visualización de este teléfono.</string>
+    <string name="settings_sendspin_player_show_cover_title">Pantalla de carátula</string>
+    <string name="settings_sendspin_player_show_cover_summary">Muestra la carátula del álbum en la pantalla de visualización de este teléfono.</string>
+    <string name="settings_sendspin_player_show_colors_title">Pantalla de colores</string>
+    <string name="settings_sendspin_player_show_colors_summary">Muestra colores que siguen la música en la pantalla de visualización de este teléfono.</string>
+    <string name="settings_sendspin_player_show_visualizer_title">Visualizador</string>
+    <string name="settings_sendspin_player_show_visualizer_summary">Muestra el espectro, el volumen y los golpes de la música en la pantalla de visualización de este teléfono.</string>
+    <string name="settings_sendspin_player_visualizer_style_title">Estilo del visualizador</string>
+    <string name="settings_sendspin_player_visualizer_style_summary">Cómo se dibuja el visualizador. En la pantalla de visualización, izquierda y derecha del mando direccional o una pulsación larga cambian al siguiente estilo.</string>
+    <string name="settings_sendspin_player_visualizer_style_bars">Barras</string>
+    <string name="settings_sendspin_player_visualizer_style_mirror">Espejo</string>
+    <string name="settings_sendspin_player_visualizer_style_circle">Círculo</string>
+    <string name="settings_sendspin_player_visualizer_style_waterfall">Cascada</string>
+    <string name="settings_sendspin_player_visualizer_style_pulse">Pulso</string>
+    <string name="settings_sendspin_services_title">Servicios de Sendspin</string>
+    <string name="settings_sendspin_services_summary">Permite que este teléfono funcione como reproductor y/o servidor Sendspin, según lo ajustado abajo. La aplicación permanece abierta en segundo plano. Es también el interruptor de la primera página.</string>
+    <string name="settings_sendspin_announce_title">El servidor Sendspin envía anuncios</string>
+    <string name="settings_sendspin_announce_summary">El servidor se anuncia en la red para que los reproductores que buscan un servidor (por ejemplo el complemento de Kodi) y otros teléfonos YAACC lo encuentren sin escribir una dirección.</string>
+    <string name="settings_sendspin_unpaired_players_title">Permitir reproductores no emparejados</string>
+    <string name="settings_sendspin_unpaired_players_summary">Los reproductores y otros teléfonos YAACC no emparejados con este teléfono pueden conectarse a su servidor, para reproducir música o controlarlo. Desactivado: solo dispositivos emparejados.</string>
+    <string name="settings_renderer_output_sendspin_option">Sendspin (solo audio)</string>
+    <string name="settings_renderer_output_sendspin_title">Reproductor o grupo Sendspin</string>
+    <string name="settings_renderer_output_sendspin_none">No se conoce ningún reproductor Sendspin. Activa la compatibilidad con Sendspin y abre una vez la lista de receptores.</string>
+    <string name="settings_renderer_output_sendspin_not_available">El reproductor o grupo guardado no se conoce ahora. Toca para elegir otro.</string>
+    <string name="settings_renderer_output_summary_sendspin">El receptor reproduce solo audio en el reproductor o grupo Sendspin elegido. Este teléfono permanece en silencio salvo que sea el reproductor elegido. No se reproducen imágenes ni vídeos.</string>
+    <string name="settings_snapcast_server_title">Servidor Snapcast (este teléfono)</string>
+    <string name="settings_snapcast_server_summary">Desactivado por defecto. Convierte este teléfono en un servidor Snapcast de la red local: los clientes Snapcast (snapclient, otros teléfonos) pueden unirse y las páginas Snapcast de la app lo muestran como cualquier servidor. Cualquiera en tu red podrá entonces unirse, cambiar grupos y volumen y enviarle audio: no hay contraseña y nada está cifrado. Necesita Wi-Fi. El teléfono solo se mantiene despierto mientras algo suena. Puertos 1704 y 1705, y 4953 a 4962 para fuentes. Necesita los servicios de Snapcast.</string>
+    <string name="settings_snapcast_feed_codec_title">Códec cuando YAACC reproduce en un servidor Snapcast</string>
+    <string name="settings_snapcast_feed_codec_summary">El códec con el que el servidor envía el flujo de este teléfono a sus clientes cuando YAACC reproduce en un servidor Snapcast. YAACC siempre envía PCM al servidor. Un flujo que ya existe en el servidor conserva su códec hasta que se elimina. Opus requiere Android 10 o posterior y un servidor que lo admita.</string>
+    <string name="settings_snapcast_server_codec_title">Códec del servidor Snapcast de YAACC</string>
+    <string name="settings_snapcast_server_codec_summary">El códec con el que el servidor Snapcast de este teléfono envía sus flujos a los clientes: para el flujo de este teléfono cuando reproduce en su propio servidor y para los flujos que otra aplicación añade sin indicar códec. Un flujo que indica un códec lo conserva.</string>
+    <string-array name="snapcast_codec_entries">
+        <item>FLAC (sin pérdida, recomendado)</item>
+        <item>PCM (sin comprimir, el más fiable)</item>
+        <item>Opus (menos tráfico, con pérdida)</item>
+    </string-array>
+</resources>
