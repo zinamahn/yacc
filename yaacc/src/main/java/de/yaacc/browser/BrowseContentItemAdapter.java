@@ -730,29 +730,29 @@ public class BrowseContentItemAdapter extends RecyclerView.Adapter<BrowseContent
 
         } else if (currentObject instanceof AudioItem) {
             typeIconRes = R.drawable.ic_baseline_audiotrack_48;
-            holder.playAll.setVisibility(View.VISIBLE);
-            holder.play.setVisibility(View.VISIBLE);
-            holder.download.setVisibility(View.VISIBLE);
-            holder.share.setVisibility(View.VISIBLE);
-            holder.playlistAdd.setVisibility(View.VISIBLE);
+            holder.playAll.setVisibility(View.GONE);
+            holder.play.setVisibility(View.GONE);
+            holder.download.setVisibility(View.GONE);
+            holder.share.setVisibility(View.GONE);
+            holder.playlistAdd.setVisibility(View.GONE);
             thumbnailUri = albumArtUri(currentObject);
         } else if (currentObject instanceof ImageItem) {
             typeIconRes = R.drawable.ic_baseline_image_48;
             holder.playAll.setVisibility(View.VISIBLE);
             holder.play.setVisibility(View.VISIBLE);
-            holder.download.setVisibility(View.VISIBLE);
-            holder.share.setVisibility(View.VISIBLE);
+            holder.download.setVisibility(View.GONE);
+            holder.share.setVisibility(View.GONE);
             holder.playlistAdd.setVisibility(View.GONE);
             if (showThumbnails && currentObject.getFirstResource() != null) {
                 thumbnailUri = Uri.parse(currentObject.getFirstResource().getValue());
             }
         } else if (currentObject instanceof VideoItem) {
             typeIconRes = R.drawable.ic_baseline_movie_48;
-            holder.playAll.setVisibility(View.VISIBLE);
-            holder.play.setVisibility(View.VISIBLE);
-            holder.download.setVisibility(View.VISIBLE);
-            holder.share.setVisibility(View.VISIBLE);
-            holder.playlistAdd.setVisibility(View.VISIBLE);
+            holder.playAll.setVisibility(View.GONE);
+            holder.play.setVisibility(View.GONE);
+            holder.download.setVisibility(View.GONE);
+            holder.share.setVisibility(View.GONE);
+            holder.playlistAdd.setVisibility(View.GONE);
             thumbnailUri = albumArtUri(currentObject);
         } else if (currentObject instanceof PlaylistItem) {
             typeIconRes = R.drawable.ic_baseline_library_music_48;
